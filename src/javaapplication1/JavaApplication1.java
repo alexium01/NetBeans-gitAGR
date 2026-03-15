@@ -60,6 +60,6 @@ public class JavaApplication1 {
             }
         
         System.out.println("Has ganado!");
-        
+        System.out.println("This is version 2.0, cloned from GitHub");
     }
 }
